@@ -1,0 +1,4 @@
+jan,name,category,shop,price,url,ref_price,ref_url,image
+4900000000017,サンプル スマートフォン 128GB ブラック,smartphone,買取店A,98000,https://shop-a.example.com/item/1,,,
+4900000000017,サンプル スマートフォン 128GB ブラック,smartphone,買取店B,97500,https://shop-b.example.com/item/1,,,
+4900000000024,サンプル ゲーム機 本体,game,買取店A,45000,https://shop-a.example.com/item/2,42000,https://store.example.com/item/2,

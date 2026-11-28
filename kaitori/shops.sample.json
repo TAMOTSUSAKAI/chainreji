@@ -1,0 +1,29 @@
+[
+  {
+    "name": "サンプル買取店A（HTMLの表）",
+    "url": "https://shop-a.example.com/",
+    "enabled": false,
+    "format": "html",
+    "pages": ["https://shop-a.example.com/price/smartphone", "https://shop-a.example.com/price/game"],
+    "row": "//table[contains(@class,'price')]//tr[td]",
+    "fields": { "jan": ".//td[1]", "name": ".//td[2]", "price": ".//td[3]", "link": ".//td[2]//a/@href" }
+  },
+  {
+    "name": "サンプル買取店B（JSON）",
+    "url": "https://shop-b.example.com/",
+    "enabled": false,
+    "format": "json",
+    "pages": ["https://shop-b.example.com/api/prices.json"],
+    "items": "data.items",
+    "fields": { "jan": "jan", "name": "title", "price": "price", "link": "url" }
+  },
+  {
+    "name": "サンプル買取店C（CSV）",
+    "url": "https://shop-c.example.com/",
+    "enabled": false,
+    "format": "csv",
+    "encoding": "SJIS-win",
+    "pages": ["https://shop-c.example.com/pricelist.csv"],
+    "fields": { "jan": "JANコード", "name": "商品名", "price": "買取価格", "link": "URL" }
+  }
+]

@@ -1,0 +1,10 @@
+Options -Indexes
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# 内部ファイルは直接見せない
+RewriteRule ^(lib|data)(/|$) - [F,L]
+RewriteRule ^(config\.php|shops\.json|.*\.sample\.(php|json)|seed_demo\.php|README\.txt)$ - [F,L]
+# 実在ファイル以外は index.php へ
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]
+</IfModule>
