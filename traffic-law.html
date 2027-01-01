@@ -232,7 +232,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{
 
   <!-- 通知 -->
   <div class="panel" id="notify">
-    <h2>🔔 施行日をお知らせ</h2>
+    <h2>施行日をお知らせ</h2>
     <p>これから施行される改正や対応期限について、<b>30日前・7日前・前日/当日</b>に、このページを開いたタイミングでブラウザ通知でお知らせします。</p>
     <div class="notifyrow">
       <button class="cta" id="notifyBtn">通知をオンにする</button>
@@ -240,14 +240,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{
     </div>
     <div class="banner">
       ブラウザ通知は「このページを開いたとき」に届く仕組みです。確実に思い出したい改正は、
-      対応期限のカードにある「📅 Googleカレンダーに登録」ボタンで、スマホのカレンダーに
+      対応期限のカードにある「Googleカレンダーに登録」ボタンで、スマホのカレンダーに
       入れておくのがおすすめです。iPhoneでもAndroidでも確実に鳴ります。
     </div>
   </div>
 
   <!-- 最新情報の調べ方 -->
   <div class="panel">
-    <h2>🔍 最新情報はここで確認</h2>
+    <h2>最新情報はここで確認</h2>
     <p>このページは手作業で更新している早見表です。正式な内容・最新の動きは、必ず一次情報でご確認ください。</p>
     <ul class="linklist">
       <li><a href="https://www.npa.go.jp/bureau/traffic/index.html" target="_blank" rel="noopener">警察庁 交通局</a>
@@ -269,7 +269,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{
 
   <!-- 印刷・このサイトについて -->
   <div class="panel">
-    <h2>🖨 印刷して持ち歩く</h2>
+    <h2>印刷して持ち歩く</h2>
     <p>絞り込んだ状態で印刷すると、閉じているカードの中身も含めて全文が出ます。
        「軽貨物・運送業」で絞ってから印刷すれば、事務所に貼る対応チェックリストになります。</p>
     <div class="notifyrow">
@@ -311,13 +311,54 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{
    who : 対象者タグ（絞り込みチップに使われます）
    points / penalty / note: カードを開いたときの詳細
    ============================================================ */
-const UPDATED = "2026-09-01";   // このページの最終更新日
+const UPDATED = "2027-01-01";   // このページの最終更新日
 
 /* ▼ホームページで公開するときは、ここを書き換えてください */
 const OWNER   = "Transporter Sakai";
 const CONTACT = "transporter.sakai@gmail.com";
 
 const LAWS = [
+
+/* ───── 2026-10-01 施行：カスハラ対策の義務化（2026-09-30 追加） ───── */
+{
+  id:"kasuhara-2026", imp:3,
+  date:"2026-10-01",
+  title:"カスタマーハラスメント（カスハラ）対策が、すべての事業主に義務化",
+  sub:"改正労働施策総合推進法。相談窓口・方針の周知・被害者への対応が「雇用管理上の措置」に",
+  who:["軽貨物・運送業"],
+  keywords:"カスハラ カスタマーハラスメント 労働施策総合推進法 義務化 相談窓口 暴言 迷惑行為 宅配 置き配 クレーム 委託元 元請け 2026年10月",
+  points:[
+    "2026年10月1日から、労働者を1人でも雇うすべての事業主（規模を問わず）に、カスハラを防ぐための雇用管理上の措置が義務づけられます",
+    "求められるのは、①カスハラを許さない方針の明確化と周知、②相談窓口の整備、③起きたときの迅速・適切な対応（被害者のケアと再発防止）です",
+    "玄関先での理不尽な暴言、土下座や過度な謝罪の要求、長時間の拘束などは、正当なクレームではなく『カスハラ』にあたる可能性があります",
+    "厚生労働省の調査では、カスハラの相談があった企業が27.9%（前回より8.4ポイント増）。宅配・運送は特に多い業種のひとつです",
+    "一人親方（個人事業主）本人は『労働者』ではないため直接の保護対象ではありませんが、委託元の会社には自社の窓口・方針づくりの義務がかかります。配達中につらい思いをしたら一人で抱えず、委託元の窓口に相談を"
+  ],
+  penalty:"直接の罰則はありません。措置を怠ると厚生労働大臣の助言・指導・勧告の対象になり、勧告に従わない場合は企業名が公表されることがあります（パワハラ防止措置と同じ仕組み）。",
+  note:"『お客様は神様』の時代は法律の上でも終わりました。委託元がどんな窓口と方針を持っているか、10月からは聞いてよい・聞くべき事柄です。自分が事業主として人を雇っている場合は、方針の1枚紙と相談先を決めて周知するところから始めてください。",
+  fig:{
+    cap:"事業主に求められる3つの措置。10月1日からは『対応しない』が法律上の不備になります。",
+    svg:`<svg viewBox="0 0 400 190" role="img" aria-label="カスハラ対策で事業主に求められる、方針の周知・相談窓口・迅速な対応の3つの措置">
+<rect x="14" y="20" width="116" height="140" rx="12" fill="#FDF1EF" stroke="#C0392B" stroke-width="1.5"/>
+<text x="72" y="52" text-anchor="middle" font-size="26" font-weight="bold" fill="#C0392B">1</text>
+<text x="72" y="84" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#20313D">方針の明確化</text>
+<text x="72" y="103" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#20313D">と周知</text>
+<text x="72" y="134" text-anchor="middle" font-size="10.5" fill="#7C8B96">「許さない」を掲げる</text>
+<rect x="142" y="20" width="116" height="140" rx="12" fill="#EAF6FC" stroke="#006C99" stroke-width="1.5"/>
+<text x="200" y="52" text-anchor="middle" font-size="26" font-weight="bold" fill="#006C99">2</text>
+<text x="200" y="84" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#20313D">相談窓口の</text>
+<text x="200" y="103" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#20313D">整備</text>
+<text x="200" y="134" text-anchor="middle" font-size="10.5" fill="#7C8B96">誰に言えばよいか</text>
+<rect x="270" y="20" width="116" height="140" rx="12" fill="#EEF8F3" stroke="#149D6F" stroke-width="1.5"/>
+<text x="328" y="52" text-anchor="middle" font-size="26" font-weight="bold" fill="#149D6F">3</text>
+<text x="328" y="84" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#20313D">迅速・適切な</text>
+<text x="328" y="103" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#20313D">対応</text>
+<text x="328" y="134" text-anchor="middle" font-size="10.5" fill="#7C8B96">ケアと再発防止</text>
+<text x="200" y="180" text-anchor="middle" font-size="11" fill="#7C8B96">労働者を1人でも雇う事業主すべてが対象（2026年10月1日〜）</text>
+</svg>`
+  },
+  source:{label:"政府広報オンライン カスタマーハラスメント対策の義務化", url:"https://www.gov-online.go.jp/article/202510/entry-9370.html"}
+},
 
 /* ───── 軽貨物運送に関わる制度（重要度高） ───── */
 {
@@ -379,6 +420,53 @@ const LAWS = [
   source:{label:"国土交通省 関東運輸局「取適法（中小受託取引適正化法）」概要", url:"https://wwwtb.mlit.go.jp/kanto/content/000370249.pdf"}
 },
 {
+  id:"butsuryu-tokushu-2027", imp:3,
+  date:"2027-04-01",
+  title:"物流特殊指定の改正 − 届け先の荷待ち・荷下ろしの押しつけも規制へ",
+  sub:"荷主から直接受ける運送の取引ルール。一人親方も守られる側。着荷主と発荷主の取引も対象に",
+  who:["軽貨物・運送業"],
+  keywords:"物流特殊指定 公正取引委員会 優越的地位の濫用 荷主 着荷主 発荷主 荷待ち 荷下ろし 検品 再配達 買いたたき 支払遅延 減額 個人事業者 取適法",
+  points:[
+    "物流特殊指定は、立場の強い荷主が運送・保管を頼む相手に無理を押しつける「優越的地位の濫用」を、公正取引委員会が取り締まるためのルールです。改正内容は2027年4月1日から施行されます",
+    "守られる側の「特定物流事業者」には個人事業者も含まれます。相手の荷主が資本金1千万円超（または従業員300人超）などの基準に当たれば、軽貨物の一人親方も対象です",
+    "禁止される行為は、代金の支払遅延（手形払い等の禁止）、代金の減額、買いたたき、物の購入や役務の利用の強制、不当な経済上の利益の提供要請、不当な運送・保管内容の変更とやり直し、協議に応じない一方的な代金決定、要求の拒否や情報提供に対する報復です",
+    "今回の改正で、届け先（着荷主）と送り主（発荷主）の取引も対象に加わりました。届け先が、契約にない荷下ろし・検品・仕分けを運送事業者にさせたり、自社の都合で長く待たせたり再配達させたりして、その費用を送り主に負わせることが規制されます",
+    "取適法（改正下請法）の施行に合わせた改正も行われています"
+  ],
+  penalty:"違反すると、公正取引委員会による排除措置命令・警告・注意等の対象になります。",
+  note:"運送会社から下請けで受ける仕事は「取適法」や「フリーランス新法」の担当で、物流特殊指定は「荷主から直接受ける仕事」の担当です。軽貨物がいちばん困りやすい届け先での荷待ち・契約外の荷下ろしが、はっきり規制の対象として書かれたのが今回の大きな点です。困ったときは公正取引委員会の相談窓口（近畿は近畿中国四国事務所 取引課）に相談できます。",
+  fig:{
+    cap:"届け先（着荷主）が、契約にない荷下ろし・検品・長い待機・再配達を運送事業者にさせ、その費用を送り主（発荷主）に負わせるのは規制の対象です。",
+    svg:`<svg viewBox="0 0 400 250" role="img" aria-label="送り主が運送事業者に運送を頼み、運送事業者が届け先へ運ぶ。届け先が契約にない荷下ろしや待機をさせ、その費用を送り主に負わせることが禁止されることを示す図">
+<defs><marker id="mArB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B6B77"/></marker>
+<marker id="mArR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C0392B"/></marker></defs>
+<rect x="12" y="20" width="112" height="44" rx="9" fill="#FFFFFF" stroke="#5B6B77"/>
+<text x="68" y="39" text-anchor="middle" font-size="12" font-weight="bold" fill="#20313D">送り主</text>
+<text x="68" y="55" text-anchor="middle" font-size="10" fill="#7C8B96">発荷主</text>
+<rect x="144" y="20" width="112" height="44" rx="9" fill="#EDF8F2" stroke="#149D6F" stroke-width="1.5"/>
+<text x="200" y="39" text-anchor="middle" font-size="12" font-weight="bold" fill="#149D6F">運送事業者</text>
+<text x="200" y="55" text-anchor="middle" font-size="10" fill="#149D6F">軽貨物の一人親方も</text>
+<rect x="276" y="20" width="112" height="44" rx="9" fill="#FFFFFF" stroke="#5B6B77"/>
+<text x="332" y="39" text-anchor="middle" font-size="12" font-weight="bold" fill="#20313D">届け先</text>
+<text x="332" y="55" text-anchor="middle" font-size="10" fill="#7C8B96">着荷主</text>
+<line x1="124" y1="42" x2="140" y2="42" stroke="#5B6B77" stroke-width="1.5" marker-end="url(#mArB)"/>
+<line x1="256" y1="42" x2="272" y2="42" stroke="#5B6B77" stroke-width="1.5" marker-end="url(#mArB)"/>
+<text x="132" y="80" text-anchor="middle" font-size="10" fill="#7C8B96">運送を頼む</text>
+<text x="264" y="80" text-anchor="middle" font-size="10" fill="#7C8B96">届ける</text>
+<rect x="150" y="104" width="238" height="58" rx="9" fill="#FDF1EF" stroke="#C0392B" stroke-dasharray="4 3"/>
+<text x="269" y="124" text-anchor="middle" font-size="11" font-weight="bold" fill="#C0392B">契約にない荷下ろし・検品・仕分け</text>
+<text x="269" y="141" text-anchor="middle" font-size="11" font-weight="bold" fill="#C0392B">自社都合の長い待機・再配達</text>
+<text x="269" y="156" text-anchor="middle" font-size="10" fill="#C0392B">届け先が運送事業者にさせる</text>
+<path d="M332 66 V100" stroke="#C0392B" stroke-width="1.5" fill="none" marker-end="url(#mArR)"/>
+<path d="M150 150 H68 V70" stroke="#C0392B" stroke-width="1.5" fill="none" marker-end="url(#mArR)"/>
+<text x="74" y="170" font-size="10.5" font-weight="bold" fill="#C0392B">その費用を送り主に負わせる</text>
+<rect x="12" y="196" width="376" height="36" rx="9" fill="#20313D"/>
+<text x="200" y="219" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">2027年4月1日から、これが規制の対象に</text>
+</svg>`
+  },
+  source:{label:"公正取引委員会「物流特殊指定をやさしく解説！」", url:"https://www.jftc.go.jp/buturyutokusyushitei/"}
+},
+{
   id:"bicycle-overtake-2026", imp:2,
   date:"2026-04-01",
   title:"自転車を追い越すときは「十分な間隔」か減速が義務に",
@@ -410,7 +498,7 @@ const LAWS = [
     "車両1台の個人事業主（一人親方）も対象で、自分自身を安全管理者として選任します"
   ],
   penalty:"未選任のまま期限を過ぎると100万円以下の罰金のほか、是正勧告・車両の使用停止処分などの対象になり得ます。",
-  note:"軽貨物事業者にとって当面いちばん重要な期限です。講習は受講してすぐ選任できるわけではないので、期限の半年前には予約を取っておくのが安全です。2025年4月以降に新規で届出した事業者にはこの猶予はなく、届出時から選任が必要です。",
+  note:"軽貨物事業者にとって当面いちばん重要な期限です。講習を受けてから選任・届出まで進める必要があり、期限が近づくほど講習の予約は取りにくくなります。まだの方は、今すぐ講習の予約を取ってください。国土交通省も2027年3月末まで、期限内の対応を呼びかける集中的な周知を行っています。2025年4月以降に新規で届出した事業者にはこの猶予はなく、届出時から選任が必要です。",
   fig:{
     cap:"いつ届出した事業者かで期限が変わります。既存事業者の猶予は2027年3月31日、特別指導・適性診断はさらに1年後の2028年3月31日までです。",
     svg:`<svg viewBox="0 0 400 240" role="img" aria-label="軽貨物事業者の安全管理者の選任期限と特別指導の期限を示す時系列図">
@@ -566,7 +654,7 @@ const LAWS = [
     "1年の拘束時間・1か月の拘束時間にも上限が設けられました",
     "長距離運行など一定の場合は拘束時間を延長できる特例があります"
   ],
-  penalty:"時間外労働の上限規制に違反すると、6か月以下の懲役または30万円以下の罰金（労働基準法）。",
+  penalty:"時間外労働の上限規制に違反すると、6か月以下の拘禁刑または30万円以下の罰金（労働基準法）。",
   note:"改善基準告示と労働時間の規制は「労働者」に対するルールなので、一人で走っている一人親方本人には直接は適用されません。ただしドライバーを雇っている（雇用している）なら適用対象です。また、この規制で大型トラックが運べる量が減った分の荷物が軽貨物に流れてきており、業界全体の荷量と運賃に大きく影響しています。",
   source:{label:"厚生労働省 自動車運転者の労働時間等の改善のための基準", url:"https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyosyu/roudoujouken05/index.html"}
 },
@@ -586,6 +674,22 @@ const LAWS = [
   penalty:"",
   note:"ドライバー側から見れば「待たされる時間を減らす」ための法律です。長時間の荷待ちが常態化している現場では、この法律を根拠に改善を求める材料になります。",
   source:{label:"全日本トラック協会 新物流効率化法", url:"https://jta.or.jp/member/kaisei_jigyoho/top/bukkoho_new.html"}
+},
+{
+  id:"chukei-yuso-2026", imp:1,
+  date:"2026-11-01",
+  title:"長距離をリレーでつなぐ「中継輸送」を後押しする制度がスタート",
+  sub:"物流効率化法が改正。国が計画を認定し、税の特例などで支援",
+  who:["軽貨物・運送業"],
+  keywords:"中継輸送 物流効率化法 改正 貨物自動車中継輸送実施計画 認定 基本方針 長距離 ドライバー 負担軽減 固定資産税 特例",
+  points:[
+    "長距離の輸送を途中で別のドライバーに引き継ぐ「中継輸送」を広げるため、物流効率化法が改正され（2026年5月公布）、2026年11月1日に施行されました",
+    "国土交通大臣が中継輸送についての基本方針を定め、国・自治体・事業者（トラック事業者、荷主、倉庫業者など）に協力の努力義務が課されました",
+    "事業者が共同で「貨物自動車中継輸送実施計画」を作り、国の認定を受けると、行政手続きをまとめて行える特例や、中継拠点の固定資産税・都市計画税の特例などの支援が受けられます"
+  ],
+  penalty:"",
+  note:"おもに長距離の幹線輸送（大型トラック）向けの制度で、軽貨物の一人親方が何かをしなければならない改正ではありません。長距離を1人で走り切る運び方を減らしていく流れのひとつとして、知っておく程度で大丈夫です。",
+  source:{label:"国土交通省 改正物流効率化法の施行期日を定める政令", url:"https://www.mlit.go.jp/report/press/tokatsu03_hh_000023.html"}
 },
 {
   id:"invoice-keika-2026", imp:3,
@@ -643,7 +747,7 @@ const LAWS = [
     "3割特例が終わったあとに備えて、簡易課税制度を選ぶ届出の期限が緩和されています"
   ],
   penalty:"",
-  note:"軽貨物の一人親方でインボイス登録している方は、納める消費税が売上にかかる消費税の2割から3割に上がるということです。売上550万円（消費税50万円）なら、10万円だった納税が15万円になる計算。手取りに直接効くので、来年の資金繰りに入れておいてください。簡易課税のほうが有利になる場合もあるため、税理士にご相談を。",
+  note:"軽貨物の一人親方でインボイス登録している方は、納める消費税が売上にかかる消費税の2割から3割に上がるということです。売上550万円（消費税50万円）なら、10万円だった納税が15万円になる計算。3割になるのは令和9年分（2027年分・2028年3月の申告）からで、2027年3月に申告する令和8年分はまだ2割特例が使えます。手取りに直接効くので、先の資金繰りに入れておいてください。簡易課税のほうが有利になる場合もあるため、税理士にご相談を。",
   source:{label:"国税庁 インボイス制度特設サイト", url:"https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice.htm"}
 },
 {
@@ -710,7 +814,7 @@ const LAWS = [
     "深夜（22時〜5時）に60時間超の時間外労働をさせた場合は75%になります",
     "労使協定を結べば、25%を超える部分を有給の休暇（代替休暇）に振り替えることもできます"
   ],
-  penalty:"割増賃金の未払いは6か月以下の懲役または30万円以下の罰金。",
+  penalty:"割増賃金の未払いは6か月以下の拘禁刑または30万円以下の罰金。",
   note:"ドライバーを雇っている軽貨物事業者向けの話です。一人親方が自分で走る分には適用されません。残業が長くなりがちな運送業では人件費への影響が大きい改正でした。",
   source:{label:"厚生労働省 月60時間超の割増賃金率引上げ", url:"https://jsite.mhlw.go.jp/yamaguchi-roudoukyoku/hourei_seido_tetsuzuki/roudoukijun_keiyaku/warihikiage_01.html"}
 },
@@ -733,6 +837,41 @@ const LAWS = [
 },
 
 /* ───── 道路交通法など、運転者全般に関わる改正 ───── */
+{
+  id:"kiken-unten-2026", imp:2,
+  date:"2026-07-21",
+  title:"「危険運転」の線引きが数字で決まった（飲酒・スピード）",
+  sub:"呼気0.5mg以上の飲酒、制限速度+50km/h以上などは一律に危険運転致死傷罪の対象",
+  who:["クルマを運転する人","軽貨物・運送業","バイク・原付"],
+  keywords:"危険運転致死傷罪 自動車運転死傷処罰法 数値基準 飲酒運転 アルコール 0.5mg 速度超過 50km 60km 高速度 ドリフト 滑走 拘禁刑",
+  points:[
+    "これまで『正常な運転が困難』『制御が困難な高速度』といったあいまいな表現だった危険運転致死傷罪に、はっきりした数値の基準が設けられました",
+    "飲酒：呼気1リットルあたり0.5mg以上（血液1ミリリットルあたり1.0mg以上）のアルコールが残った状態で運転して人を死傷させると、一律に対象になります。お酒に強いかどうかは関係ありません",
+    "スピード：最高速度が60km/h以下の道路では『最高速度+50km/h』以上、60km/hを超える道路では『最高速度+60km/h』以上で走って人を死傷させると、一律に対象になります（例：最高速度50km/hの道路で100km/h以上、80km/hの道路で140km/h以上）",
+    "数値に届かなくても、状況によっては従来どおり危険運転と判断されることがあります",
+    "タイヤをわざと滑らせたり浮かせたりして走る行為（ドリフト走行など）も、新しく対象に加わりました",
+    "2026年7月21日以降の運転に適用されます"
+  ],
+  penalty:"危険運転致死傷罪は、人にけがをさせた場合は15年以下の拘禁刑、死亡させた場合は1年以上の有期拘禁刑。過失運転致死傷罪（7年以下の拘禁刑または100万円以下の罰金）より大幅に重い罪です。",
+  note:"センターラインのない生活道路は2026年9月から法定30km/hになっているため、そうした道では80km/h以上がこの基準に当たります。また、前の晩に深酒をした翌朝の『残り酒』でも、数値を超えていれば対象です。仕事でハンドルを握る人ほど、翌朝の配達に残らない飲み方を意識してください。",
+  source:{label:"法務省 危険運転致死傷罪の法改正Q&A", url:"https://www.moj.go.jp/keiji1/keiji12_00239.html"}
+},
+{
+  id:"menkyo-17-6-2026", imp:1,
+  date:"2026-04-01",
+  title:"普通免許の試験が17歳6か月から受けられるように",
+  sub:"仮免許と本免許の試験が対象。免許証をもらえるのは18歳になってから",
+  who:["クルマを運転する人"],
+  keywords:"普通免許 準中型免許 仮免許 受験 年齢 17歳6か月 18歳 早生まれ 高校生 教習所 運転免許試験",
+  points:[
+    "普通免許・準中型免許について、仮免許の取得と本免許の試験を受けられる年齢が、18歳から17歳6か月に引き下げられました",
+    "18歳の誕生日の6か月前から、仮免許の取得と本免許の受験ができます",
+    "免許証が交付されるのは、これまでどおり18歳になってからです。18歳になる前に試験に合格しても、免許証を受け取るまでは運転できません"
+  ],
+  penalty:"",
+  note:"早生まれの高校生でも、卒業・就職までに免許を取りやすくするための改正です。高校を出てすぐ運転の仕事に就きたい人や、新卒を採用したい事業者にとっては、入社時に免許がそろいやすくなります。",
+  source:{label:"警視庁 受験資格に係る年齢要件の引き下げ", url:"https://www.keishicho.metro.tokyo.lg.jp/menkyo/oshirase/exam_age.html"}
+},
 {
   id:"bicycle-blue-ticket-2026", imp:1,
   date:"2026-04-01",
@@ -859,13 +998,13 @@ const LAWS = [
   id:"bicycle-penalty-2024", imp:1,
   date:"2024-11-01",
   title:"自転車の「ながらスマホ」「酒気帯び」に罰則",
-  sub:"スマホ見ながら運転で懲役刑もあり得るように",
+  sub:"スマホ見ながら運転で拘禁刑もあり得るように",
   who:["自転車に乗る人"],
   keywords:"自転車 ながらスマホ 携帯電話 酒気帯び 飲酒運転 罰則強化",
   points:[
-    "自転車運転中のスマホ使用（通話・画面注視）に罰則：6月以下の懲役または10万円以下の罰金",
-    "スマホ使用で事故などの危険を生じさせた場合：1年以下の懲役または30万円以下の罰金",
-    "自転車の「酒気帯び運転」に新たに罰則：3年以下の懲役または50万円以下の罰金",
+    "自転車運転中のスマホ使用（通話・画面注視）に罰則：6月以下の拘禁刑または10万円以下の罰金",
+    "スマホ使用で事故などの危険を生じさせた場合：1年以下の拘禁刑または30万円以下の罰金",
+    "自転車の「酒気帯び運転」に新たに罰則：3年以下の拘禁刑または50万円以下の罰金",
     "酒類を提供した店や同乗者・自転車を貸した人にも罰則あり"
   ],
   penalty:"いずれも「反則金」ではなく刑事罰。前科がつく可能性があります。",
@@ -877,7 +1016,7 @@ const LAWS = [
 <text x="103" y="44" text-anchor="middle" font-size="22" font-weight="bold" fill="#C0392B">✕</text>
 <text x="103" y="76" text-anchor="middle" font-size="12" fill="#20313D">手に持って通話する</text>
 <text x="103" y="98" text-anchor="middle" font-size="12" fill="#20313D">画面をじっと見る</text>
-<text x="103" y="140" text-anchor="middle" font-size="12" font-weight="bold" fill="#C0392B">懲役・罰金の対象</text>
+<text x="103" y="140" text-anchor="middle" font-size="12" font-weight="bold" fill="#C0392B">拘禁刑・罰金の対象</text>
 <rect x="206" y="10" width="182" height="152" rx="12" fill="#EDF8F2" stroke="#149D6F" stroke-width="1.5"/>
 <text x="297" y="44" text-anchor="middle" font-size="22" font-weight="bold" fill="#149D6F">○</text>
 <text x="297" y="76" text-anchor="middle" font-size="12" fill="#20313D">ホルダーに固定して</text>
@@ -900,7 +1039,7 @@ const LAWS = [
     "運転には免許・ヘルメット・ナンバープレート・自賠責保険が必要",
     "「自転車のつもりで」歩道走行・ノーヘル運転をすると無免許運転等になるおそれ"
   ],
-  penalty:"無免許運転は3年以下の懲役または50万円以下の罰金。",
+  penalty:"無免許運転は3年以下の拘禁刑または50万円以下の罰金。",
   note:"通販で「免許不要」をうたうフル電動自転車には要注意。電動アシスト自転車（アシスト比率が基準内）とは別物です。",
   fig:{
     cap:"見た目が自転車でも、モーターだけで走れる車両は法律上「原付」。ペダルをこいでいても扱いは変わりません。",
@@ -1085,8 +1224,8 @@ const LAWS = [
   keywords:"あおり運転 妨害運転罪 車間距離 幅寄せ 免許取消し",
   points:[
     "他の車の通行を妨害する目的での急ブレーキ・車間距離不保持・幅寄せなど10類型を「妨害運転」として厳罰化",
-    "妨害運転：3年以下の懲役または50万円以下の罰金",
-    "高速道路上で停車させるなど著しい危険を生じさせた場合：5年以下の懲役または100万円以下の罰金",
+    "妨害運転：3年以下の拘禁刑または50万円以下の罰金",
+    "高速道路上で停車させるなど著しい危険を生じさせた場合：5年以下の拘禁刑または100万円以下の罰金",
     "違反すると免許は一発で取消し（欠格期間2〜3年）"
   ],
   penalty:"自転車によるあおり行為（14類型）も危険行為として講習の対象。",
@@ -1102,7 +1241,7 @@ const LAWS = [
   keywords:"ながら運転 携帯電話 スマホ カーナビ注視 反則金 点数",
   points:[
     "運転中の携帯電話の保持・使用：違反点数3点、反則金18,000円（普通車）",
-    "スマホ使用等で事故などの交通の危険を生じさせた場合：1年以下の懲役または30万円以下の罰金で即・免許停止レベル（違反点数6点）",
+    "スマホ使用等で事故などの交通の危険を生じさせた場合：1年以下の拘禁刑または30万円以下の罰金で即・免許停止レベル（違反点数6点）",
     "カーナビ画面の注視も対象"
   ],
   penalty:"「交通の危険」を生じさせた場合は反則金制度の対象外＝刑事罰。",
@@ -1307,8 +1446,8 @@ function render(){
             <div class="ctitle">${l.title}</div>
             <div class="csub">${l.sub}</div>
             <div class="tags">
-              ${isToday?`<span class="tag today">🔔 本日${kind==="期限"?"が対応期限":"から施行"}</span>`
-                :future?`<span class="tag fut">🔜 これから${kind==="期限"?"対応":"施行"}</span>`:''}
+              ${isToday?`<span class="tag today">◎ 本日${kind==="期限"?"が対応期限":"から施行"}</span>`
+                :future?`<span class="tag fut">▶ これから${kind==="期限"?"対応":"施行"}</span>`:''}
               ${l.imp===3?'<span class="tag imp">★★★ 軽貨物に必須</span>':''}
               ${l.who.map(w=>`<span class="tag who">${w}</span>`).join("")}
             </div>
@@ -1324,7 +1463,7 @@ function render(){
         ${l.note?`<h4>ひとこと解説</h4><p style="font-size:13.5px;margin:0;">${l.note}</p>`:""}
         <div class="srcline">
           <span>出典：<a href="${l.source.url}" target="_blank" rel="noopener">${l.source.label}</a></span>
-          ${future?`<a class="icsbtn" href="${gcalUrl(l)}" target="_blank" rel="noopener">📅 Googleカレンダーに登録</a>`:""}
+          ${future?`<a class="icsbtn" href="${gcalUrl(l)}" target="_blank" rel="noopener">Googleカレンダーに登録</a>`:""}
           ${future?`<button class="icsbtn" data-ics="${l.id}">⬇ カレンダーファイル(.ics)</button>`:""}
         </div>
       </div>`;
